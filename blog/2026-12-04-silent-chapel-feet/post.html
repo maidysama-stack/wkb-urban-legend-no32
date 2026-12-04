@@ -15,23 +15,27 @@
 #scfeet-blog .cta{display:block;width:max-content;max-width:100%;margin:40px auto 10px;padding:13px 26px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font:600 15px system-ui;color:var(--gold)}
 #scfeet-blog .notice{border-left:2px solid var(--gold);padding:10px 16px;color:var(--muted);font-size:13px;margin:40px 0 0}
 #scfeet-blog .tabs{position:sticky;top:8px;z-index:20;display:flex;justify-content:center;gap:6px;width:max-content;max-width:100%;margin:0 auto 30px;padding:7px;background:#14110fee;border:1px solid var(--line);border-radius:999px}
-#scfeet-blog .tabs button{border:0;background:transparent;color:#aaa;padding:9px 14px;border-radius:999px;cursor:pointer;font:600 13px system-ui}
-#scfeet-blog .tabs button.on{background:#eee6da;color:#111}
-#scfeet-blog [data-lang]{display:none}
-#scfeet-blog [data-lang].active{display:block}
+#scfeet-blog .tabs label{background:transparent;color:#aaa;padding:9px 14px;border-radius:999px;cursor:pointer;font:600 13px system-ui}
+#scfeet-blog .lang-radio{position:absolute;opacity:0;pointer-events:none}
+#scfeet-blog section[data-lang]{display:none}
+#sc-ja:checked ~ section[data-lang=ja],#sc-ko:checked ~ section[data-lang=ko],#sc-en:checked ~ section[data-lang=en]{display:block}
+#sc-ja:checked ~ .tabs label[for=sc-ja],#sc-ko:checked ~ .tabs label[for=sc-ko],#sc-en:checked ~ .tabs label[for=sc-en]{background:#eee6da;color:#111}
 @media(max-width:600px){#scfeet-blog .wrap{padding:24px 14px 60px}#scfeet-blog h2{font-size:19px}}
 </style>
 <div id="scfeet-blog">
 <div class="wrap">
 <div class="kicker">SILENT CHAPEL · UPDATE · 2026.12.04</div>
 <div class="hero"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-04-silent-chapel-feet/silent-chapel-feet-thumbnail.jpg" alt="Silent Chapel アップデート：ひざまずく巡礼者についに足が生えた様子 / 실렌트 채플 순례자에게 발이 생긴 모습" width="1200" height="630" /></div>
+<input class="lang-radio" type="radio" name="scfeet-lang" id="sc-ja" checked="checked" />
+<input class="lang-radio" type="radio" name="scfeet-lang" id="sc-ko" />
+<input class="lang-radio" type="radio" name="scfeet-lang" id="sc-en" />
 <div class="tabs">
-<button class="on" data-pick="ja" type="button">日本語</button>
-<button data-pick="ko" type="button">한국어</button>
-<button data-pick="en" type="button">English</button>
+<label for="sc-ja">日本語</label>
+<label for="sc-ko">한국어</label>
+<label for="sc-en">English</label>
 </div>
 
-<section class="active" data-lang="ja" lang="ja">
+<section data-lang="ja" lang="ja">
 <p><strong>Silent Chapel</strong>は、静かに座って黙想したり、ロザリオの祈りを一段ずつ唱えたりできる<strong>3Dの仮想聖堂</strong>です。今回のアップデートは小さいけれど、かなり大事なもの。そう、<strong>足</strong>です。</p>
 <h2>これまで、巡礼者には足がありませんでした</h2>
 <p>巡礼者がひざまずくと、長い衣のすそから下は……何もありませんでした。脚は一本の棒のようで曲がらず、ひざまずく姿勢では、スカートの内側と外側が逆に見えてしまう問題もありました。祈りの場所なのに、巡礼者が少し宙に浮いているように見えていたのです。</p>
@@ -95,19 +99,3 @@
 </section>
 </div>
 </div>
-<script>
-(function(){
-  var root=document.getElementById('scfeet-blog'); if(!root) return;
-  var btns=root.querySelectorAll('.tabs button');
-  btns.forEach(function(btn){
-    btn.addEventListener('click',function(){
-      btns.forEach(function(b){b.classList.remove('on');});
-      btn.classList.add('on');
-      var lang=btn.getAttribute('data-pick');
-      root.querySelectorAll('[data-lang]').forEach(function(sec){
-        sec.classList.toggle('active',sec.getAttribute('data-lang')===lang);
-      });
-    });
-  });
-})();
-</script>
