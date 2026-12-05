@@ -1,0 +1,196 @@
+<style>
+#tkt-blog{--fg:#4a2335;--muted:#9a6a80;--pink:#ff5c9a;--line:#f6c3d7;width:100%;margin:0;padding:0;background:linear-gradient(180deg,#fff3f8,#ffe6f0 40%,#fff6fa);color:var(--fg);font-family:"Hiragino Maru Gothic ProN","Hiragino Sans","Noto Sans JP","Noto Sans KR",system-ui,sans-serif;line-height:1.9}
+#tkt-blog *{box-sizing:border-box}
+#tkt-blog .wrap{max-width:820px;margin:auto;padding:36px 18px 80px}
+#tkt-blog .kicker{text-align:center;letter-spacing:.22em;color:var(--pink);font:700 12px system-ui}
+#tkt-blog .hero{margin:22px 0 30px}
+#tkt-blog figure{margin:34px 0}
+#tkt-blog figure img,#tkt-blog .hero img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid var(--line);background:#fff}
+#tkt-blog figure.mid img{max-width:620px;margin:auto}
+#tkt-blog figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+#tkt-blog h2{margin:52px 0 18px;color:var(--pink);font-size:21px;letter-spacing:.03em;line-height:1.5}
+#tkt-blog h3{margin:30px 0 10px;font-size:17px;color:#c2306f}
+#tkt-blog p{margin:0 0 18px}
+#tkt-blog .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:16px 0}
+#tkt-blog .card b{color:#c2306f}
+#tkt-blog .card .rev{display:block;color:var(--muted);font-size:14px;margin-top:4px}
+#tkt-blog .takako{border-left:3px solid var(--pink);padding:6px 16px;margin:20px 0;color:#b02a63;font-style:italic}
+#tkt-blog a{color:#d23c7c}
+#tkt-blog .links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:40px 0 10px}
+#tkt-blog .cta{display:inline-block;padding:12px 22px;border:1px solid var(--pink);border-radius:999px;text-decoration:none;font:600 14px system-ui;color:#d23c7c;background:#fff}
+#tkt-blog .note{color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px;margin-top:40px}
+#tkt-blog .tabs{position:sticky;top:8px;z-index:20;display:flex;justify-content:center;gap:6px;width:max-content;max-width:100%;margin:0 auto 30px;padding:7px;background:#fff0f6ee;border:1px solid var(--line);border-radius:999px}
+#tkt-blog .tabs label{color:#b07a92;padding:9px 14px;border-radius:999px;cursor:pointer;font:600 13px system-ui}
+#tkt-blog .lang-radio{position:absolute;opacity:0;pointer-events:none}
+#tkt-blog section[data-lang]{display:none}
+#tt-ja:checked ~ section[data-lang=ja],#tt-ko:checked ~ section[data-lang=ko],#tt-en:checked ~ section[data-lang=en]{display:block}
+#tt-ja:checked ~ .tabs label[for=tt-ja],#tt-ko:checked ~ .tabs label[for=tt-ko],#tt-en:checked ~ .tabs label[for=tt-en]{background:#ff5c9a;color:#fff}
+@media(max-width:600px){#tkt-blog .wrap{padding:24px 14px 60px}#tkt-blog h2{font-size:19px}}
+</style>
+<div id="tkt-blog">
+<div class="wrap">
+<div class="kicker">TAKAKO TAROT · DECK GUIDE</div>
+<div class="hero"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-thumbnail.jpg" alt="タカコ・タロットのカード5枚：魔術師、オルタカード「あんたはあたしのもの」「わるいおしり」「うち、来る？」、太陽 / 타카코 타로 카드 다섯 장" width="1200" height="630" /></div>
+<input class="lang-radio" type="radio" name="tkt-lang" id="tt-ja" checked="checked" />
+<input class="lang-radio" type="radio" name="tkt-lang" id="tt-ko" />
+<input class="lang-radio" type="radio" name="tkt-lang" id="tt-en" />
+<div class="tabs">
+<label for="tt-ja">日本語</label>
+<label for="tt-ko">한국어</label>
+<label for="tt-en">English</label>
+</div>
+
+<section data-lang="ja" lang="ja">
+<p>タロットのカードが全部ピンクで、全部の絵に同じ人がいたら？　しかもその人が、筋肉ムキムキでエプロン姿のラーメン屋の店主だったら？　それが<strong>タカコ・タロット</strong>です。ウェブトゥーン『ワンズキング・ブライド：都市伝説』のタカコが主役の、ちょっとおかしなタロットデッキを紹介します。</p>
+
+<h2>タカコ・タロットってどんなデッキ？</h2>
+<p>中身は、いちばん有名なライダー・ウェイト版（RWS）と同じ<strong>78枚</strong>。大アルカナ22枚に、ワンド・カップ・ソード・ペンタクルの小アルカナ56枚です。カードの意味もRWSと同じなので、ふつうのタロットの本でそのまま読めます。違うのは、どのカードにもタカコがいること。愚者も、魔術師も、太陽の下で白い馬に乗る子どもも、全部タカコです。</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-majors.jpg" alt="タカコ・タロットの愚者、魔術師、恋人、太陽のカード。どれもピンクの服のタカコが描かれている" width="1200" loading="lazy" /><figcaption>愚者・魔術師・恋人・太陽。魔術師の手にあるのは……おたま</figcaption></figure>
+<p>魔術師の机にはワンド・カップ・ソード・ペンタクルの四つの道具がそろっていますが、カップの代わりにラーメンどんぶり、そして手にはおたま。無限大のマークは麺でできています。タカコにとって魔法とは、だいたいラーメンのことです。</p>
+
+<h2>本番はここから：オルタカード12枚</h2>
+<p>78枚のほかに、このデッキだけの<strong>オルタカード（別バージョン）が12枚</strong>入っています。もとになっているのは主に「悪魔」、そして「塔」と「恋人」。タイトルは……読めばわかります。</p>
+
+<h3>わるいおしり（悪魔から）</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-booty.jpg" alt="悪魔のカードと、オルタカード「わるいおしり」3枚。後ろ姿のタカコを見上げてハートの目になる人たち" width="1200" loading="lazy" /><figcaption>悪魔 → わるいおしり／おじさんたち／彼と彼女</figcaption></figure>
+<div class="card"><b>わるいおしり</b>　目が離せない誘惑。わかっていてもついて行ってしまう魅力。<span class="rev">逆位置：魔法に気づいて我に返る。</span></div>
+<p>悪魔のしっぽをつけたタカコが、振り返ってウインク。下で見上げる人たちの目は全部ハートです。「おじさんたち」版では大人の男性二人が、「彼と彼女」版では男女そろって見とれています。<strong>老若男女を問わず惑わす</strong>、というのがこのカードの大事なポイント。逆位置が出たら、隣の人をひじでつついて我に返りましょう。</p>
+
+<h3>うち、来る？（悪魔から）</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-invite.jpg" alt="オルタカード「うち、来る？」「わるいおしり・帰り道」「悪魔・会社員編」。ラーメン屋の入口で手招きするタカコと会社員" width="1200" loading="lazy" /><figcaption>うち、来る？／わるいおしり・帰り道／悪魔・会社員編</figcaption></figure>
+<div class="card"><b>うち、来る？</b>　断りにくいお誘い。敷居をまたげば戻りにくくなります。<span class="rev">逆位置：丁寧に断って自分の道へ。</span></div>
+<p>夜、提灯の灯るラーメン屋の入口で、タカコがハートの鍵を揺らしながら手招き。「うち」はもちろんお店のことです……たぶん。会社員シリーズでは、帰り道の会社員たちがピンクのリボンで台座に結ばれていますが、カードの説明いわく<strong>「結ばれたリボンは実はゆるい」</strong>。自分でほどけるんです。</p>
+
+<h3>ほんと、しょうがないわね（塔から）</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-hopeless.jpg" alt="塔のカードと、オルタカード「ほんと、しょうがないわね」2枚。ラーメンどんぶりの塔が雷で崩れ、タカコが額を押さえる" width="1200" loading="lazy" /><figcaption>塔 → ほんと、しょうがないわね／会社員編</figcaption></figure>
+<div class="card"><b>ほんと、しょうがないわね</b>　積み上げたものが一気にガラガラと。このままではだめだと認めるとき。<span class="rev">逆位置：崩れる寸前でなんとか持ちこたえる。</span></div>
+<p>積み上げたラーメンどんぶりの塔に雷が落ちて、麺が宙を舞い、誰かがどんぶりをかぶって落ちていく。その前でタカコは額に手を当てて、深いため息。タロットでいちばん怖いと言われる「塔」が、タカコの手にかかるとこうなります。会社員編では、崩れるのは積み上がった仕事。説明のひとこと「言い訳より後始末が先」が刺さります。</p>
+
+<h3>あんたはあたしのもの（悪魔から）</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-mine.jpg" alt="オルタカード「あんたはあたしのもの」3枚。タカコが相手を片腕で抱え、ハートの南京錠つきの鎖で二人を結んでいる" width="1200" loading="lazy" /><figcaption>あんたはあたしのもの／会社員編／彼女</figcaption></figure>
+<div class="card"><b>あんたはあたしのもの</b>　ぎゅっとつかんで離さない心。独占欲と執着。愛か束縛か見きわめて。<span class="rev">逆位置：錠が外れ、手放す。</span></div>
+<p>片腕でがっちり抱えて、ハートの南京錠つきの鎖でぐるぐる巻き。鍵はもう片方の手で、相手の届かない高さに。ここでいちばん笑えるのは、カードの意味がとても真面目なことです。「それは愛？　それとも束縛？」――タカコに抱えられながら考えるには、なかなか重い質問です。</p>
+
+<h3>恋人・つないだ手（恋人から）</h3>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-lovers.jpg" alt="恋人のカードと、オルタカード「恋人・つないだ手」。黒髪の女性とタカコが見つめ合って手をつなぐ" width="900" loading="lazy" /><figcaption>恋人 → 恋人・つないだ手</figcaption></figure>
+<div class="card"><b>恋人・つないだ手</b>　目が合い、手をつなぐ瞬間。心の向くほうを選んで。<span class="rev">逆位置：ためらって手を離してしまう。</span></div>
+<p>12枚のなかでいちばん素直に甘いカード。バラに囲まれて、黒髪の女性とタカコが見つめ合います。ほかのオルタが騒がしいぶん、このカードが出るとちょっとほっとします。</p>
+
+<h2>カードの裏と、ワンドのキング</h2>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-back.jpg" alt="タカコ・タロットのピンクのカード裏面（交差したおたまとハート）と、ワンドのキングのカード" width="800" loading="lazy" /><figcaption>裏面のモチーフは交差したおたま。右はワンドのキング</figcaption></figure>
+<p>カードの裏は、交差した<strong>おたま</strong>とハートとリボン。最後までラーメン屋です。そして前回の記事で紹介したワンドのキングもこのデッキの一枚。王冠をかぶって玉座に座るタカコは、相変わらずキングなのかクイーンなのかわかりません。</p>
+<p class="takako">「タロットの答えはいつもひとつ。迷ったら、まずラーメン食べに来なさい。」――タカコ</p>
+
+<h2>どこで見られるの？</h2>
+<p>タカコ・タロットは、オンラインの儀式部屋<strong>「月明かりのシェルター」</strong>に入っています。いまは<strong>シェルターの主人だけが引けるデッキ</strong>なので、お客さんは並んでいるのを見ることはできますが、自分で引くことはまだできません。かわりに、ライダー・ウェイト版などほかのデッキで占ってみてください。</p>
+<div class="links">
+<a class="cta" href="https://magic.takakoworld.com/" target="_blank" rel="noopener">月明かりのシェルターへ →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/king-of-wands-tarot-wands-king-bride.html">ワンドのキングとWKBの記事</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend" target="_blank" rel="noopener">ウェブトゥーンを読む</a>
+</div>
+<p class="note">カードの正位置・逆位置の意味はタカコ・タロット独自の説明です。タロットの解釈は読み手によって変わります。遊び心で楽しんでください。</p>
+</section>
+
+<section data-lang="ko" lang="ko">
+<p>타로 카드가 전부 분홍색이고, 모든 그림에 같은 사람이 있다면? 게다가 그 사람이 근육 빵빵한 앞치마 차림의 라면집 사장이라면? 그게 바로 <strong>타카코 타로</strong>예요. 웹툰 「완드킹 브라이드: 도시괴담」의 타카코가 주인공인, 조금 이상한 타로 덱을 소개합니다.</p>
+
+<h2>타카코 타로는 어떤 덱인가요?</h2>
+<p>구성은 가장 유명한 라이더 웨이트(RWS) 덱과 같은 <strong>78장</strong>이에요. 메이저 아르카나 22장, 완드·컵·소드·펜타클 마이너 아르카나 56장. 카드 뜻도 RWS와 같아서 보통 타로 책으로 그대로 읽을 수 있어요. 다른 점은 모든 카드에 타카코가 있다는 것. 바보도, 마법사도, 태양 아래 백마를 탄 아이도 전부 타카코예요.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-majors.jpg" alt="타카코 타로의 바보, 마법사, 연인, 태양 카드. 모두 분홍 옷의 타카코가 그려져 있음" width="1200" loading="lazy" /><figcaption>바보·마법사·연인·태양. 마법사 손에 든 건…… 국자</figcaption></figure>
+<p>마법사의 책상에는 완드·컵·소드·펜타클 네 가지 도구가 다 있는데, 컵 대신 라면 그릇이 있고 손에는 국자를 들었어요. 무한대 기호는 면발로 만들어져 있고요. 타카코에게 마법이란, 대체로 라면이에요.</p>
+
+<h2>진짜는 지금부터: 얼터 카드 12장</h2>
+<p>78장 말고도 이 덱에만 있는 <strong>얼터 카드(다른 버전) 12장</strong>이 들어 있어요. 원본은 주로 「악마」, 그리고 「탑」과 「연인」. 제목은…… 읽어 보면 압니다.</p>
+
+<h3>나쁜 엉덩이 (악마에서)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-booty.jpg" alt="악마 카드와 얼터 카드 나쁜 엉덩이 3장. 뒷모습의 타카코를 올려다보며 하트 눈이 된 사람들" width="1200" loading="lazy" /><figcaption>악마 → 나쁜 엉덩이 / 아저씨들 / 남과 여</figcaption></figure>
+<div class="card"><b>나쁜 엉덩이</b>　눈을 뗄 수 없는 유혹. 알면서도 따라가게 되는 매력.<span class="rev">역방향: 홀린 걸 알아차리고 정신을 차림.</span></div>
+<p>악마 꼬리를 단 타카코가 뒤돌아보며 윙크. 아래에서 올려다보는 사람들 눈은 전부 하트예요. 「아저씨들」 버전에서는 다 큰 아저씨 둘이, 「남과 여」 버전에서는 남녀가 나란히 넋을 놓고 있어요. <strong>남녀노소 가리지 않고 홀린다</strong>는 게 이 카드의 핵심. 역방향이 나오면 옆 사람 옆구리를 찔러서 정신 차리세요.</p>
+
+<h3>너 우리 집에 갈래? (악마에서)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-invite.jpg" alt="얼터 카드 너 우리 집에 갈래, 나쁜 엉덩이 퇴근길, 악마 회사원. 라면집 문 앞에서 손짓하는 타카코와 회사원" width="1200" loading="lazy" /><figcaption>너 우리 집에 갈래? / 나쁜 엉덩이 · 퇴근길 / 악마 · 회사원</figcaption></figure>
+<div class="card"><b>너 우리 집에 갈래?</b>　거절하기 어려운 초대. 문턱을 넘으면 돌아가기 어려워요.<span class="rev">역방향: 정중히 사양하고 내 길로 감.</span></div>
+<p>밤, 등불 켜진 라면집 문 앞에서 타카코가 하트 열쇠를 흔들며 손짓해요. "우리 집"은 물론 가게 얘기예요…… 아마도요. 회사원 시리즈에서는 퇴근길 회사원들이 분홍 리본으로 기둥에 묶여 있는데, 카드 설명에 따르면 <strong>"묶인 리본은 사실 느슨해요"</strong>. 혼자서도 풀 수 있다는 거죠.</p>
+
+<h3>넌 진짜 답이 없구나 (탑에서)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-hopeless.jpg" alt="탑 카드와 얼터 카드 넌 진짜 답이 없구나 2장. 라면 그릇 탑이 번개에 무너지고 타카코가 이마를 짚음" width="1200" loading="lazy" /><figcaption>탑 → 넌 진짜 답이 없구나 / 회사원</figcaption></figure>
+<div class="card"><b>넌 진짜 답이 없구나</b>　쌓아 올린 것이 한 번에 와르르. 이대로는 안 된다는 걸 인정할 때.<span class="rev">역방향: 무너지기 직전에 겨우 수습함.</span></div>
+<p>쌓아 올린 라면 그릇 탑에 번개가 떨어지고, 면발이 날아다니고, 누군가는 그릇을 뒤집어쓴 채 떨어져요. 그 앞에서 타카코는 이마를 짚고 깊은 한숨. 타로에서 가장 무섭다는 「탑」이 타카코 손을 거치면 이렇게 됩니다. 회사원 버전에서 무너지는 건 쌓아 둔 일이에요. 설명 한 줄 "변명보다 수습이 먼저예요"가 아프게 와닿아요.</p>
+
+<h3>넌 내 꺼 (악마에서)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-mine.jpg" alt="얼터 카드 넌 내 꺼 3장. 타카코가 상대를 한 팔로 안고 하트 자물쇠 달린 사슬로 둘을 묶음" width="1200" loading="lazy" /><figcaption>넌 내 꺼 / 회사원 / 그녀</figcaption></figure>
+<div class="card"><b>넌 내 꺼</b>　꽉 붙잡는 마음, 소유욕과 집착. 사랑인지 속박인지 살펴봐요.<span class="rev">역방향: 자물쇠가 풀리고 놓아줌.</span></div>
+<p>한 팔로 꽉 끌어안고, 하트 자물쇠 달린 사슬로 칭칭. 열쇠는 다른 손으로 상대가 닿지 않는 높이에 들고 있어요. 제일 웃긴 건 카드 뜻이 엄청 진지하다는 거예요. "이건 사랑일까, 속박일까?" 타카코 팔에 안긴 채로 고민하기엔 꽤 무거운 질문이죠.</p>
+
+<h3>연인 · 맞잡은 손 (연인에서)</h3>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-lovers.jpg" alt="연인 카드와 얼터 카드 연인 맞잡은 손. 검은 머리 여성과 타카코가 마주 보며 손을 잡음" width="900" loading="lazy" /><figcaption>연인 → 연인 · 맞잡은 손</figcaption></figure>
+<div class="card"><b>연인 · 맞잡은 손</b>　눈을 맞추고 손을 잡는 순간. 마음이 가는 쪽을 고르세요.<span class="rev">역방향: 망설이다 손을 놓침.</span></div>
+<p>12장 중에서 가장 순하게 달달한 카드. 장미에 둘러싸여 검은 머리 여성과 타카코가 마주 봐요. 다른 얼터들이 워낙 시끄러워서, 이 카드가 나오면 조금 안심이 돼요.</p>
+
+<h2>카드 뒷면, 그리고 완드의 킹</h2>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-back.jpg" alt="타카코 타로의 분홍 카드 뒷면(교차한 국자와 하트)과 완드의 킹 카드" width="800" loading="lazy" /><figcaption>뒷면 무늬는 교차한 국자. 오른쪽은 완드의 킹</figcaption></figure>
+<p>카드 뒷면은 교차한 <strong>국자</strong>와 하트와 리본. 끝까지 라면집이에요. 그리고 지난 글에서 소개한 완드의 킹도 이 덱의 한 장이에요. 왕관 쓰고 옥좌에 앉은 타카코는 여전히 킹인지 퀸인지 구별이 안 됩니다.</p>
+<p class="takako">"타로의 답은 늘 하나야. 헷갈리면 일단 라면 먹으러 와." — 타카코</p>
+
+<h2>어디서 볼 수 있나요?</h2>
+<p>타카코 타로는 온라인 의식의 방 <strong>「달빛 쉘터」</strong>에 들어 있어요. 지금은 <strong>쉘터 주인만 꺼낼 수 있는 덱</strong>이라, 손님은 덱이 놓인 걸 볼 수는 있지만 직접 뽑을 수는 아직 없어요. 대신 라이더 웨이트 같은 다른 덱으로 점을 쳐 보세요.</p>
+<div class="links">
+<a class="cta" href="https://magic.takakoworld.com/" target="_blank" rel="noopener">달빛 쉘터 들어가기 →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/king-of-wands-tarot-wands-king-bride.html">완드의 킹과 WKB 글</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend" target="_blank" rel="noopener">웹툰 보러 가기</a>
+</div>
+<p class="note">카드의 정방향·역방향 뜻은 타카코 타로만의 설명이에요. 타로 해석은 읽는 사람마다 달라요. 재미로 즐겨 주세요.</p>
+</section>
+
+<section data-lang="en" lang="en">
+<p>What if every tarot card were pink, and the same person appeared in every picture? And what if that person were a very muscular ramen-shop owner in an apron? That is the <strong>Takako Tarot</strong>, a slightly strange tarot deck starring Takako from the webtoon <em>Wands King Bride: Urban Legends</em>.</p>
+
+<h2>What kind of deck is the Takako Tarot?</h2>
+<p>It has the same <strong>78 cards</strong> as the famous Rider-Waite-Smith (RWS) deck: 22 Major Arcana and 56 Minor Arcana in Wands, Cups, Swords and Pentacles. The meanings follow RWS too, so any ordinary tarot book works. The difference is that Takako is on every card. The Fool, the Magician, the child riding a white horse under the Sun: all Takako.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-majors.jpg" alt="The Fool, the Magician, the Lovers and the Sun from the Takako Tarot, each showing Takako in pink" width="1200" loading="lazy" /><figcaption>The Fool, the Magician, the Lovers, the Sun. And in the Magician's hand... a ladle</figcaption></figure>
+<p>The Magician's table has all four tools, wand, cup, sword and pentacle, except the cup is a ramen bowl and the hand holds a ladle. The infinity sign is made of noodles. For Takako, magic is mostly ramen.</p>
+
+<h2>The real show: 12 alternate cards</h2>
+<p>Besides the 78 cards, the deck has <strong>12 alternate cards</strong> found nowhere else. Most come from the Devil, plus the Tower and the Lovers. As for the titles... you will see.</p>
+
+<h3>Bad Booty (from the Devil)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-booty.jpg" alt="The Devil card and three Bad Booty alternate cards: people with heart eyes looking up at Takako from behind" width="1200" loading="lazy" /><figcaption>The Devil → Bad Booty / The Gentlemen / Him and Her</figcaption></figure>
+<div class="card"><b>Bad Booty</b>　A temptation you cannot look away from; a charm you follow knowing better.<span class="rev">Reversed: you notice the spell and snap out of it.</span></div>
+<p>Takako, wearing a little devil tail, looks back over one shoulder with a wink. Everyone looking up has heart eyes. In "The Gentlemen" two grown men are dazzled; in "Him and Her" a man and a woman stare side by side. The key point: <strong>it bewitches everyone, young or old</strong>. If it comes up reversed, nudge the person next to you and wake up.</p>
+
+<h3>Wanna Come to My Place? (from the Devil)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-invite.jpg" alt="Alternate cards Wanna Come to My Place, Bad Booty After Work and The Devil Office Edition: Takako beckoning from a ramen shop door to an office worker" width="1200" loading="lazy" /><figcaption>Wanna Come to My Place? / Bad Booty · After Work / The Devil · Office Edition</figcaption></figure>
+<div class="card"><b>Wanna Come to My Place?</b>　An invitation that is hard to refuse; once over the threshold it is hard to turn back.<span class="rev">Reversed: a polite no, and you go your own way.</span></div>
+<p>At night, in the lantern-lit doorway of a ramen shop, Takako beckons while dangling a heart-shaped key. "My place" means the shop, of course... probably. In the office series, office workers on their way home are tied to a pedestal with pink ribbon, but the card text says <strong>"the ribbon that binds is actually loose."</strong> You can untie it yourself.</p>
+
+<h3>You Are Truly Hopeless (from the Tower)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-hopeless.jpg" alt="The Tower card and two You Are Truly Hopeless alternate cards: a tower of ramen bowls struck by lightning while Takako face-palms" width="1200" loading="lazy" /><figcaption>The Tower → You Are Truly Hopeless / Office Edition</figcaption></figure>
+<div class="card"><b>You Are Truly Hopeless</b>　What was stacked up comes crashing down at once; time to admit this way does not work.<span class="rev">Reversed: caught just before the collapse.</span></div>
+<p>Lightning strikes a tower of stacked ramen bowls, noodles fly, and someone tumbles down wearing a bowl on their head. In front, Takako face-palms with a deep sigh. This is what happens to the Tower, the scariest card in tarot, in Takako's hands. In the office edition the thing that collapses is a pile of work, and one line of the text hits hard: "clean up before you explain."</p>
+
+<h3>You Are Mine (from the Devil)</h3>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-mine.jpg" alt="Three You Are Mine alternate cards: Takako holding someone in one arm, both wrapped in a chain with a heart padlock" width="1200" loading="lazy" /><figcaption>You Are Mine / Office Edition / Her</figcaption></figure>
+<div class="card"><b>You Are Mine</b>　A heart that grips tight: possessiveness and attachment. Ask whether it is love or a leash.<span class="rev">Reversed: the lock opens and you let go.</span></div>
+<p>A firm one-arm hug, wrapped round and round in a chain with a heart padlock, and the key held high out of reach. The funniest part is how serious the meaning is. "Is this love, or a leash?" is a heavy question to think about while Takako is holding you.</p>
+
+<h3>The Lovers · Hand in Hand (from the Lovers)</h3>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-lovers.jpg" alt="The Lovers card and the alternate card Hand in Hand: a black-haired woman and Takako holding hands and looking at each other" width="900" loading="lazy" /><figcaption>The Lovers → The Lovers · Hand in Hand</figcaption></figure>
+<div class="card"><b>The Lovers · Hand in Hand</b>　The moment eyes meet and hands join; choose where your heart goes.<span class="rev">Reversed: you hesitate and the hand slips away.</span></div>
+<p>The gentlest, sweetest of the twelve. Surrounded by roses, a black-haired woman and Takako look into each other's eyes. The other alternates are so loud that drawing this one feels like a little relief.</p>
+
+<h2>The card back, and the King of Wands</h2>
+<figure class="mid"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-05-takako-tarot/tt-back.jpg" alt="The pink card back of the Takako Tarot with crossed ladles and hearts, next to the King of Wands card" width="800" loading="lazy" /><figcaption>The back shows crossed ladles. On the right, the King of Wands</figcaption></figure>
+<p>The card back has crossed <strong>ladles</strong>, hearts and a ribbon. A ramen shop to the very end. The King of Wands from our last post is also in this deck. Takako on the throne, crown and all, still can't be told apart as King or Queen.</p>
+<p class="takako">"Tarot only ever has one answer. When in doubt, come eat ramen first." — Takako</p>
+
+<h2>Where can I see it?</h2>
+<p>The Takako Tarot lives in <strong>Moonlight Shelter</strong>, an online ritual room. Right now it is <strong>a deck only the Shelter's owner can draw</strong>, so guests can see it on the table but can't draw from it yet. Try a reading with the Rider-Waite or another deck instead.</p>
+<div class="links">
+<a class="cta" href="https://magic.takakoworld.com/" target="_blank" rel="noopener">Enter Moonlight Shelter →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/king-of-wands-tarot-wands-king-bride.html">King of Wands × WKB post</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend" target="_blank" rel="noopener">Read the webtoon</a>
+</div>
+<p class="note">The upright and reversed meanings here are the Takako Tarot's own. Tarot readings vary from reader to reader. Enjoy it for fun.</p>
+</section>
+</div>
+</div>
