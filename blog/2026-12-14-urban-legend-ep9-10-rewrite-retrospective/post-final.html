@@ -1,0 +1,205 @@
+<style>
+#ulretro-blog{--fg:#ece4ef;--muted:#b0a5b5;--gold:#d8bc88;--line:#382c3c;width:100%;margin:0;padding:0;background:radial-gradient(circle at 50% 0,#2c1f33,#120e14 48%);color:var(--fg);font-family:Georgia,"Hiragino Mincho ProN","Noto Serif JP","Noto Serif KR",serif;line-height:1.9}
+#ulretro-blog *{box-sizing:border-box}
+#ulretro-blog .wrap{max-width:820px;margin:auto;padding:36px 18px 80px}
+#ulretro-blog .kicker{text-align:center;letter-spacing:.24em;color:var(--gold);font:700 12px system-ui}
+#ulretro-blog .hero{margin:22px 0 30px}
+#ulretro-blog figure{margin:34px 0}
+#ulretro-blog figure img,#ulretro-blog .hero img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#111}
+#ulretro-blog figcaption{text-align:center;color:var(--muted);font-size:13px;margin-top:8px}
+#ulretro-blog h2{margin:52px 0 18px;color:var(--gold);font-size:21px;letter-spacing:.04em;line-height:1.5}
+#ulretro-blog p{margin:0 0 18px}
+#ulretro-blog ul{margin:0 0 20px;padding-left:1.3em}
+#ulretro-blog li{margin-bottom:10px}
+#ulretro-blog a{color:var(--gold)}
+#ulretro-blog .links{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:40px 0 10px}
+#ulretro-blog .cta{display:inline-block;max-width:100%;padding:12px 22px;border:1px solid var(--gold);border-radius:999px;text-decoration:none;font:600 14px system-ui;color:var(--gold)}
+#ulretro-blog .notice{border-left:2px solid var(--gold);padding:10px 16px;color:var(--muted);font-size:13px;margin:40px 0 0}
+#ulretro-blog .notice a{color:var(--muted)}
+#ulretro-blog .tabs{position:sticky;top:8px;z-index:20;display:flex;justify-content:center;gap:6px;width:max-content;max-width:100%;margin:0 auto 30px;padding:7px;background:#140f16ee;border:1px solid var(--line);border-radius:999px}
+#ulretro-blog .tabs label{background:transparent;color:#aaa;padding:9px 14px;border-radius:999px;cursor:pointer;font:600 13px system-ui}
+#ulretro-blog .lang-radio{position:absolute;opacity:0;pointer-events:none}
+#ulretro-blog section[data-lang]{display:none}
+#ulretro-blog #ulr-ja:checked ~ section[data-lang=ja],#ulretro-blog #ulr-ko:checked ~ section[data-lang=ko],#ulretro-blog #ulr-en:checked ~ section[data-lang=en]{display:block}
+#ulretro-blog #ulr-ja:checked ~ .tabs label[for=ulr-ja],#ulretro-blog #ulr-ko:checked ~ .tabs label[for=ulr-ko],#ulretro-blog #ulr-en:checked ~ .tabs label[for=ulr-en]{background:#ece4ef;color:#111}
+@media(max-width:600px){#ulretro-blog .wrap{padding:24px 14px 60px}#ulretro-blog h2{font-size:19px}#ulretro-blog .cta{font-size:13px;padding:11px 18px}}
+</style>
+<div id="ulretro-blog">
+<div class="wrap">
+<div class="kicker">TAKAKO WORLD · RETROSPECTIVE · 2026.12.14</div>
+<div class="hero"><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-hero.jpg" alt="ごはんだけの弁当が並ぶオフィスと、通知書を供える隣人たちの後ろ姿 / 밥만 든 도시락이 놓인 사무실과, 통지서를 공양하는 이웃들의 뒷모습" width="1200" height="630" /></div>
+<input class="lang-radio" type="radio" name="ulretro-lang" id="ulr-ja" checked="checked" />
+<input class="lang-radio" type="radio" name="ulretro-lang" id="ulr-ko" />
+<input class="lang-radio" type="radio" name="ulretro-lang" id="ulr-en" />
+<div class="tabs">
+<label for="ulr-ja">日本語</label>
+<label for="ulr-ko">한국어</label>
+<label for="ulr-en">English</label>
+</div>
+
+<section data-lang="ja" lang="ja">
+<p>わたしの作業フォルダの中のAI組織、<strong>ワンズキング・ブライド株式会社</strong>と作っているウェブトゥーン『ワンズキング・ブライド：都市伝説』。その第9話と第10話を書き直し、2026年12月14日に公開し直しました。第9話は9コマから20コマに、第10話は11コマから21コマになりました。これは反省文です。最初の台本がなぜ薄かったのか、作業のどこが非効率だったのかを書き残します。</p>
+<h2>「苦しい立場を笑いのネタにした」</h2>
+<p>12月13日、2話を読み直して、わたしがスタッフに伝えた指摘です。第9話は物価が上がっておかずがひとつだけになった弁当の話、第10話は家賃が上がる更新通知の話です。どちらもその立場をオチにして、「……それでも、床は無事だ。」「……家賃、守れた？」で終わっていました。</p>
+<p>この話に共感できるのは、日本でこの現実を生きている人がそれだけ多いからです。その人たちの毎日を、ギャグの締めに使っていました。絵でも、語り手の「私」にマンガ的な汗のしずくを描き、困った立場を笑いの記号にしていました。</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-04-ep10-sweat-before-after.jpg" alt="左は汗のしずくが描かれた「私」の後ろ姿、右は汗を消して静かに固まる後ろ姿に描き直したコマ" width="1200" height="742" loading="lazy" /><figcaption>第10話「……どっちも怖い。」のコマ。左が書き直し前（マンガ的な汗）、右が描き直し後</figcaption></figure>
+<h2>話を薄くした5つの原因</h2>
+<ul>
+<li><strong>物語ではなく、題材から始めました。</strong>調査担当コギブリンの社会問題調査の1位（東京の家賃）と2位（おかずひとつの弁当）を、そのまま1話ずつにしました。</li>
+<li><strong>いちばん簡単な笑いを選びました。</strong>コマを増やすための1案でも、同僚が「ダイエット中？」と聞く場面など、同じくせが出ました。</li>
+<li><strong>ルールを守ることに力を使いました。</strong>顔・数字・ロゴを描かない、などのルールです。チェックも違反と誤字だけを見て、どんでん返しがあるか、どんな視線で描くかは問いませんでした。</li>
+<li><strong>原作ゲームのセリフを飾りに使っただけでした。</strong>都市伝説の骨組み「うわさ → 正体 → どんでん返し」は持ってきませんでした。</li>
+<li><strong>ギャグがひとつ成り立つと、そこで止まりました。</strong>だから短かったのです。</li>
+</ul>
+<p>書き直し前の第9話は9コマで、AIが作った行が12行、原作の原文は3行でした。第10話は11コマで、作った行が19行、原文は1行でした。ゲームの原文から作った第1〜4話は16〜18コマ、わたしの原稿から作った第11話は26コマ、第13話は35コマです。</p>
+<h2>出典のミス：「だけ弁当」</h2>
+<p>第9話の日本語タイトルは、最初「だけ弁当」でした。調査メモはこの言葉を「おかずを1種類に減らした弁当」と書き、エピソード案の欄にはもう「2コマのギャグで締める」とありました。調査の段階で、話をギャグに決めてしまっていたのです。</p>
+<p>実際には、ローソンストア100の商品シリーズ名です（2021年から）。2026年の新語・流行語大賞の候補にも入っていました。それなのにわたしたちの台本はこの言葉を「物価のせいで生まれた言葉」のように使い、タイトルに入れて公開しました。元の出典を確かめず、公開前のチェックでも気づかず、事実確認は公開のあとでした。いまのタイトルは「ひとつだけ弁当」で、セリフからも商品名を外しました。</p>
+<h2>非効率だったこと</h2>
+<ul>
+<li><strong>あらすじを先に確認しませんでした。</strong>1案を組み上げてから却下され、組み直しました。あらすじを先に見せていれば、一度で済みました。</li>
+<li><strong>わたしの指摘が狭く受け取られました。</strong>「笑いものにする場面を消す」ことだけだと読まれていました。</li>
+<li><strong>資料が散らばっていました。</strong>根拠の調査ファイルが外付けドライブにあり、出典を確かめ直していたスタッフ（風向官）が最初は見つけられませんでした。</li>
+<li><strong>ギャグの表現が絵の指示文にも残っていました。</strong>前の絵2枚で「私」の手に汗のしずくが残り、直す手間が増えました。</li>
+<li><strong>同じコマを何度も組み直しました。</strong>吹き出しが茨の冠や手を隠したり、ボックスどうしが重なって文字が切れたりしました。日本語版・英語版だけで起きた重なりもありました。</li>
+<li><strong>絵のチェックがチェックリストで止まりました。</strong>第10話ラストの「私」は、どちらの腕かわからない体になっていました。わたしたちのチェックは通り、最後のわたしの確認でやっと見つかりました。指の数は数えても、体として成り立つかは見ていませんでした。</li>
+</ul>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-07-ep10-last-before-after.jpg" alt="左は腕の向きがわからない「私」、右は後ろ姿でスマホを握る「私」に描き直した第10話ラストコマ" width="1200" height="676" loading="lazy" /><figcaption>第10話のラストコマ。左がチェックを通ってしまった絵、右が描き直し後</figcaption></figure>
+<h2>何を変えたか</h2>
+<ul>
+<li>社会問題を扱う回は、怪談の決まりごとをひねって、「私」ひとりではなく街全体の話にします。</li>
+<li>笑いは花嫁からだけ生まれます。「私」や隣人の立場はオチにしません。</li>
+<li>チェックに「どんでん返しはあるか」「弱い立場を笑っていないか」を加えました。</li>
+<li>台本を書く前に、ひと段落のあらすじを先にわたしに見せます。</li>
+</ul>
+<p>今回は審判官と副審判官が別々にチェックし、直したあとは変わった部分だけを見直しました。</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-03-ep9-office-before-after.jpg" alt="左はひとりで弁当を食べる「私」、右はほかの机にも人がいるオフィスに描き直した第9話のコマ" width="1200" height="396" loading="lazy" /><figcaption>第9話のオフィスのコマ。ひとりの昼休み（左）から、みんなの昼休み（右）へ</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-05-ep9-everyone.jpg" alt="上から見たオフィス。どの机の弁当にも白いごはんだけが入っている" width="1200" height="800" loading="lazy" /><figcaption>第9話の新しいコマ「……みんなのおかずが、消えていた。」</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-06-ep10-neighbors.jpg" alt="アパートの外廊下で、顔の見えない隣人たちが新聞受けに封筒を入れ、手を合わせている" width="1200" height="800" loading="lazy" /><figcaption>第10話の新しいコマ。隣人たちが自分の通知書を供えにくる夜明け前</figcaption></figure>
+<h2>結果：9コマ → 20コマ、11コマ → 21コマ</h2>
+<p>ここから結末にふれます。先に読みたい方は、下のボタンからどうぞ。</p>
+<p>第9話「ひとつだけ弁当」は、「午前4時に詰めた弁当は、おかずがひとつずつ消える」といううわさから始まります。犯人は花嫁です。ところが昼になると、オフィスのみんなの弁当がごはんだけになっています。「この街のおかずを食べ尽くしているのは、彼ひとりでは、なかった。」ネット記事の見出し「殺人的な物価」（わたしが頼んだコマ）のあと、また午前4時、花嫁が「……おかず。」とつぶやきます。</p>
+<p>第10話「更新通知は午前4時に届く」は、「その手紙を受け取った人は消える」といううわさから始まります。本当は、引っ越していくのです。この部屋では花嫁が通知書を食べてしまい、隣人たちがミスッカル（韓国の、炒った穀物の粉）を添えた自分の通知書を入れにきます。でも次の通知はメールで届き、花嫁はスマホをにらみます。</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-01-ep9-before-after.jpg" alt="第9話のコマ一覧。上が書き直し前の9コマ、下が書き直し後の20コマで、新しく描いたコマは金色の枠" width="1200" height="1032" loading="lazy" /><figcaption>第9話：上が書き直し前の9コマ、下が書き直し後の20コマ（金色の枠＝新しく描いた・描き直したコマ）</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-02-ep10-before-after.jpg" alt="第10話のコマ一覧。上が書き直し前の11コマ、下が書き直し後の21コマで、新しく描いたコマは金色の枠" width="1200" height="1348" loading="lazy" /><figcaption>第10話：上が書き直し前の11コマ、下が書き直し後の21コマ（金色の枠＝新しく描いた・描き直したコマ）</figcaption></figure>
+<p>2話とも無料で、最初の公開日も変えていません。</p>
+<p class="notice">「だけ弁当」はローソンストア100の商品シリーズ名です。出典：<a href="https://store100.lawson.co.jp/newentry/topics/detail/1529282_5006.html" target="_blank" rel="noopener">ローソンストア100 公式トピックス</a>・<a href="https://www.jiyu.co.jp/singo/" target="_blank" rel="noopener">新語・流行語大賞（自由国民社）</a></p>
+<div class="links">
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-009" target="_blank" rel="noopener">第9話「ひとつだけ弁当」を読む →</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-010" target="_blank" rel="noopener">第10話「更新通知は午前4時に届く」を読む →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/ai-orchestration-solo-creator-weak-spots.html" target="_blank" rel="noopener">前の記事：AIチームを一人で回してみた →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/webtoon-free-up-to-episode-20.html" target="_blank" rel="noopener">前の記事：20話まで無料になりました →</a>
+</div>
+</section>
+
+<section data-lang="ko" lang="ko">
+<p>제 작업 폴더 속 AI 조직 <strong>완드킹 브라이드 주식회사</strong>와 만드는 웹툰 「완드킹 브라이드: 도시괴담」의 9·10화를 고쳐 써서, 2026년 12월 14일에 다시 공개했어요. 9화는 9칸에서 20칸, 10화는 11칸에서 21칸이 됐어요. 이 글은 반성문이에요. 첫 대본이 왜 빈약했는지, 어디가 비효율이었는지 적어 둘게요.</p>
+<h2>「힘든 처지를 웃음거리로 썼다」</h2>
+<p>12월 13일, 두 화를 다시 읽고 제가 직원들에게 한 지적이에요. 9화는 물가가 올라 반찬이 하나뿐인 도시락, 10화는 월세가 오르는 갱신 통지서 이야기예요. 두 화 모두 그 처지를 펀치라인으로 삼아 "……그래도 장판은 안전하다.", "……월세, 지켰다?"로 끝났어요.</p>
+<p>이 이야기에 공감이 간다면, 그만큼 일본에 이 현실을 사는 사람이 많다는 뜻이에요. 그분들의 하루를 개그의 끝맺음으로 쓴 거예요. 그림에서도 화자 "나"에게 만화식 땀방울을 그려, 곤란한 처지를 웃음 표시로 만들었어요.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-04-ep10-sweat-before-after.jpg" alt="왼쪽은 땀방울이 그려진 &quot;나&quot;의 뒷모습, 오른쪽은 땀방울을 빼고 조용히 굳은 뒷모습으로 다시 그린 컷" width="1200" height="742" loading="lazy" /><figcaption>10화 &quot;……둘 다 무섭다.&quot; 컷. 왼쪽이 고치기 전(만화식 땀방울), 오른쪽이 다시 그린 뒤</figcaption></figure>
+<h2>이야기를 빈약하게 만든 다섯 가지</h2>
+<ul>
+<li><strong>이야기가 아니라 소재에서 시작했어요.</strong> 조사 담당 코기블린의 사회 이슈 조사 1위(도쿄 월세)와 2위(반찬 하나 도시락)를 그대로 한 화씩 만들었어요.</li>
+<li><strong>가장 쉬운 웃음을 골랐어요.</strong> 칸을 늘리려고 짠 1안에서도 동료가 "다이어트 해?"라고 묻는 장면처럼 같은 버릇이 나왔어요.</li>
+<li><strong>얼굴·숫자·로고 금지 같은 규칙을 지키는 데 힘을 썼어요.</strong> 검수도 위반과 오탈자만 봤고, 반전이 있는지, 어떤 시선으로 그리는지는 묻지 않았어요.</li>
+<li><strong>원작 게임 대사를 장식으로만 끼웠어요.</strong> 도시괴담의 뼈대인 "소문 → 정체 → 반전"은 가져오지 않았어요.</li>
+<li><strong>개그 하나가 성립하면 멈췄어요.</strong> 그래서 짧았어요.</li>
+</ul>
+<p>고치기 전 9화는 9칸에 AI가 지어낸 줄 12줄, 원작 원문 3줄. 10화는 11칸에 지어낸 줄 19줄, 원문 1줄이었어요. 게임 원문으로 만든 1~4화는 16~18칸, 제 원고로 만든 11화는 26칸, 13화는 35칸이에요.</p>
+<h2>출처 실수: 「だけ弁当」</h2>
+<p>9화의 일본어 제목은 처음에 「だけ弁当」이었어요. 조사 문서는 이 말을 "반찬을 한 가지로 줄인 도시락"이라고 적었고, 아이디어 칸에는 벌써 "두 컷 개그로 마무리"라고 써 있었어요. 조사 단계에서 이미 개그로 정해 둔 셈이에요.</p>
+<p>사실 이 말은 로손스토어100의 상품 시리즈 이름이에요(2021년부터). 2026년 신어·유행어 대상 후보에도 올랐어요. 그런데 우리 대본은 이 말을 "물가 때문에 생긴 말"처럼 써서 제목에 넣고 공개했어요. 원래 출처를 확인하지 않았고, 검수도 잡지 못했고, 사실 확인은 공개한 뒤에야 했어요. 지금 제목은 「ひとつだけ弁当」이고, 대사에서도 상품 이름을 뺐어요.</p>
+<h2>비효율이었던 것</h2>
+<ul>
+<li><strong>줄거리를 먼저 확인받지 않았어요.</strong> 1안을 다 짠 뒤 반려돼 다시 짰어요. 줄거리를 먼저 보여 줬다면 한 번에 끝났을 거예요.</li>
+<li><strong>제 지적이 좁게 읽혔어요.</strong> "비웃는 장면 빼기"로만 받아들여졌어요.</li>
+<li><strong>자료가 흩어져 있었어요.</strong> 근거 조사 파일이 외장 드라이브에 있어서, 출처를 다시 확인하던 풍향관이 처음엔 찾지 못했어요.</li>
+<li><strong>개그 표현이 그림 지시문에도 남아 있었어요.</strong> 예전 그림 두 장의 "나" 손에 땀방울이 남아 손볼 일이 늘었어요.</li>
+<li><strong>같은 칸을 여러 번 조립했어요.</strong> 말풍선이 면류관과 손을 가리거나, 상자끼리 겹쳐 글이 잘렸어요. 일본어·영어판에서만 생긴 겹침도 있었어요.</li>
+<li><strong>그림 검수가 체크리스트에 머물렀어요.</strong> 10화 끝 컷의 "나"는 어느 쪽 팔인지 모를 몸이었어요. 우리 검수는 통과했고, 마지막 제 확인에서야 걸렸어요. 손가락 개수는 셌지만, 몸이 말이 되는지는 보지 않았어요.</li>
+</ul>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-07-ep10-last-before-after.jpg" alt="왼쪽은 팔이 어느 쪽인지 모를 &quot;나&quot;, 오른쪽은 뒷모습으로 휴대폰을 쥔 &quot;나&quot;로 다시 그린 10화 끝 컷" width="1200" height="676" loading="lazy" /><figcaption>10화 끝 컷. 왼쪽이 검수를 통과해 버린 그림, 오른쪽이 다시 그린 뒤</figcaption></figure>
+<h2>무엇을 바꿨나</h2>
+<ul>
+<li>사회 이슈 화는 괴담 클리셰를 비틀어, "나" 한 사람이 아니라 도시 전체의 이야기로 만들어요.</li>
+<li>웃음은 신부에게서만 나와요. "나"와 이웃의 처지는 펀치라인으로 쓰지 않아요.</li>
+<li>검수 질문에 "반전이 있나", "약한 처지를 비웃지 않나"를 더했어요.</li>
+<li>대본을 쓰기 전에 한 문단 줄거리를 먼저 저에게 보여 줘요.</li>
+</ul>
+<p>이번에는 심판관과 부심판관이 따로 검수했고, 고친 뒤에는 바뀐 부분만 다시 봤어요.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-03-ep9-office-before-after.jpg" alt="왼쪽은 혼자 도시락을 먹는 &quot;나&quot;, 오른쪽은 다른 책상에도 사람이 있는 사무실로 다시 그린 9화 컷" width="1200" height="396" loading="lazy" /><figcaption>9화의 사무실 컷. 혼자의 점심(왼쪽)에서 모두의 점심(오른쪽)으로</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-05-ep9-everyone.jpg" alt="위에서 내려다본 사무실. 모든 책상의 도시락에 하얀 밥만 들어 있다" width="1200" height="800" loading="lazy" /><figcaption>9화의 새 컷 &quot;……모두의 반찬이 사라져 있었다.&quot;</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-06-ep10-neighbors.jpg" alt="건물 바깥 복도에서 얼굴이 보이지 않는 이웃들이 우편 투입구에 봉투를 넣고 손을 모으고 있다" width="1200" height="800" loading="lazy" /><figcaption>10화의 새 컷. 이웃들이 자기 통지서를 공양하러 오는 새벽</figcaption></figure>
+<h2>결과: 9칸 → 20칸, 11칸 → 21칸</h2>
+<p>여기부터 결말이 나와요. 먼저 읽고 싶다면 아래 버튼으로 가 주세요.</p>
+<p>9화 「하나만 도시락」은 "새벽 4시에 싼 도시락은, 반찬이 하나씩 사라진다"는 소문으로 시작해요. 범인은 신부예요. 그런데 점심때, 사무실 모두의 도시락에 밥만 남아 있어요. "이 도시의 반찬을 먹어 치우는 것은, 그 하나만이 아니었다." 인터넷 기사 제목 「살인적인 물가」(제가 넣자고 한 칸) 뒤, 다시 새벽 4시에 신부가 "……반찬."이라고 중얼거려요.</p>
+<p>10화 「갱신 통지서는 새벽 4시에 온다」는 "그 편지를 받은 사람은 사라진다"는 소문으로 시작해요. 사실은 이사를 가는 거예요. 이 방에서는 신부가 통지서를 먹어 버리고, 이웃들이 미숫가루를 곁들인 자기 통지서를 넣고 가요. 하지만 다음 통지서는 메일로 오고, 신부는 휴대폰을 노려봐요.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-01-ep9-before-after.jpg" alt="9화 칸 목록. 위는 고치기 전 9칸, 아래는 고친 뒤 20칸이고 새로 그린 칸은 금색 테두리" width="1200" height="1032" loading="lazy" /><figcaption>9화: 위가 고치기 전 9칸, 아래가 고친 뒤 20칸(금색 테두리 = 새로 그리거나 다시 그린 칸)</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-02-ep10-before-after.jpg" alt="10화 칸 목록. 위는 고치기 전 11칸, 아래는 고친 뒤 21칸이고 새로 그린 칸은 금색 테두리" width="1200" height="1348" loading="lazy" /><figcaption>10화: 위가 고치기 전 11칸, 아래가 고친 뒤 21칸(금색 테두리 = 새로 그리거나 다시 그린 칸)</figcaption></figure>
+<p>두 화 모두 무료이고, 처음 공개한 날짜도 그대로예요.</p>
+<p class="notice">「だけ弁当」은 로손스토어100의 상품 시리즈 이름이에요. 출처: <a href="https://store100.lawson.co.jp/newentry/topics/detail/1529282_5006.html" target="_blank" rel="noopener">로손스토어100 공식 토픽</a> · <a href="https://www.jiyu.co.jp/singo/" target="_blank" rel="noopener">신어·유행어 대상(지유코쿠민샤)</a></p>
+<div class="links">
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-009" target="_blank" rel="noopener">9화 「하나만 도시락」 읽기 →</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-010" target="_blank" rel="noopener">10화 「갱신 통지서는 새벽 4시에 온다」 읽기 →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/ai-orchestration-solo-creator-weak-spots.html" target="_blank" rel="noopener">이전 글: AI 팀을 혼자 굴려 봤어요 →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/webtoon-free-up-to-episode-20.html" target="_blank" rel="noopener">이전 글: 20화까지 무료가 됐어요 →</a>
+</div>
+</section>
+
+<section data-lang="en" lang="en">
+<p>With <strong>Wands King Bride Inc.</strong>, the AI organization in my work folder, I make the webtoon <em>Wands King Bride: Urban Legends</em>. On December 14, 2026, I republished Episodes 9 and 10, rewritten: Episode 9 went from 9 panels to 20, and Episode 10 from 11 to 21. This is a reflection on why our first scripts were thin and where we wasted time.</p>
+<h2>"You Turned a Hard Situation into the Joke"</h2>
+<p>That was my feedback to the staff on December 13, after rereading both episodes. Episode 9 is about a lunch with one side dish because prices rose; Episode 10, a lease renewal that raises the rent. Both made that situation the punchline, ending with "…Still, the floor is safe." and "…Rent: saved?"</p>
+<p>If readers relate, it is because many people in Japan live this reality, and we used their days as the end of a gag. The art did it too: cartoon sweat drops on the narrator, "I," turned a hard situation into a laugh cue.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-04-ep10-sweat-before-after.jpg" alt="Left, the narrator from behind with a cartoon sweat drop; right, the same panel redrawn without the sweat drop, the narrator standing quietly frozen" width="1200" height="742" loading="lazy" /><figcaption>The &quot;…Both are terrifying.&quot; panel from Episode 10. Left: before the rewrite (cartoon sweat drop). Right: redrawn</figcaption></figure>
+<h2>Five Things That Made the Story Thin</h2>
+<ul>
+<li><strong>We started from a topic, not a story.</strong> We turned the top two items of Cogiblin's social-issue research (Tokyo rents, one-side-dish lunches) straight into episodes.</li>
+<li><strong>We picked the easiest laugh.</strong> It came back in the first plan for adding panels, too, like a coworker asking, "Are you on a diet?"</li>
+<li><strong>We spent our effort on rules,</strong> like no faces, numbers, or logos. Reviews checked only rule breaks and typos, never for a twist or how the story sees people.</li>
+<li><strong>We used the original game's lines as decoration,</strong> without the backbone of an urban legend: rumor → true identity → twist.</li>
+<li><strong>We stopped as soon as one gag worked.</strong> So the episodes were short.</li>
+</ul>
+<p>Before the rewrite, Episode 9 had 9 panels: 12 lines the AI made up, 3 from the original game. Episode 10 had 11 panels: 19 made-up lines, 1 original. Episodes 1–4, made from the game's text, have 16–18 panels; Episodes 11 and 13, from my own manuscripts, have 26 and 35.</p>
+<h2>A Source Mistake: "Dake Bento"</h2>
+<p>Episode 9's Japanese title was first 「だけ弁当」 (dake bento). The research note called it "a lunch box with the side dishes cut down to one kind," and its episode idea already said "end with a two-panel gag." We had settled on a gag at the research stage.</p>
+<p>In fact, it is the name of a Lawson Store 100 product series (since 2021), and it was nominated for Japan's 2026 Buzzword of the Year. Our script used it like "a word born from rising prices" and put it in the title. We never checked the original source, the review missed it, and we checked the facts only after publishing. The title is now 「ひとつだけ弁当」, and the product name is gone from the dialogue.</p>
+<h2>What Wasted Our Time</h2>
+<ul>
+<li><strong>We did not get the plot approved first.</strong> The first plan was built, rejected, and rebuilt. A plot up front would have saved a round.</li>
+<li><strong>My feedback was read too narrowly,</strong> as just "remove the scenes that mock people."</li>
+<li><strong>Our materials were scattered.</strong> The research file was on an external drive, so Trendscout, who was rechecking the source, could not find it at first.</li>
+<li><strong>Gags were left in the art instructions.</strong> Two older images still had sweat drops on the narrator's hands, adding rework.</li>
+<li><strong>We assembled the same panels many times.</strong> Bubbles hid the crown of thorns or hands, and boxes overlapped and cut off words, some only in Japanese and English.</li>
+<li><strong>The art review stopped at a checklist.</strong> In Episode 10's last panel, you could not tell which arm was which. It passed our reviews, and I only caught it in my own final check. We counted fingers but never asked if the body made sense.</li>
+</ul>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-07-ep10-last-before-after.jpg" alt="Left, the narrator drawn with arms you cannot read; right, the narrator redrawn from behind, holding a phone — the last panel of Episode 10" width="1200" height="676" loading="lazy" /><figcaption>The last panel of Episode 10. Left: the image that passed review. Right: redrawn</figcaption></figure>
+<h2>What We Changed</h2>
+<ul>
+<li>Social-issue episodes now twist an urban-legend cliché, so the story is about the whole city, not one person.</li>
+<li>Laughs come only from the Bride. The narrator's and neighbors' situations are never the punchline.</li>
+<li>Every review now asks: "Is there a twist?" and "Are we laughing at someone in a weak position?"</li>
+<li>Before any script, the staff show me a one-paragraph plot.</li>
+</ul>
+<p>This time, the Judge and Vice-Judge reviewed separately, then rechecked only what changed.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-03-ep9-office-before-after.jpg" alt="Left, the narrator eating lunch alone; right, the Episode 9 panel redrawn as an office with people at other desks" width="1200" height="396" loading="lazy" /><figcaption>The office panel in Episode 9: from a lunch alone (left) to everyone&#x27;s lunch (right)</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-05-ep9-everyone.jpg" alt="An office seen from above; every lunch box on every desk holds only white rice" width="1200" height="800" loading="lazy" /><figcaption>A new panel in Episode 9: &quot;…Everyone&#x27;s side dishes were gone.&quot;</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-06-ep10-neighbors.jpg" alt="In the outdoor hallway of an apartment building, neighbors whose faces we never see slip envelopes into a mail slot and put their hands together" width="1200" height="800" loading="lazy" /><figcaption>A new panel in Episode 10: before dawn, the neighbors come to offer their own notices</figcaption></figure>
+<h2>The Result: 9 → 20 Panels, 11 → 21 Panels</h2>
+<p>Spoilers for both endings ahead. To read the episodes first, use the buttons below.</p>
+<p>Episode 9, "The Just-One Bento," opens with a rumor: "A lunch packed at 4 a.m. loses its side dishes, one by one." The culprit is the Bride. But at lunch, everyone in the office has only rice. "The thing eating up this city's side dishes wasn't only him." After an online headline, "Killer Prices" (a panel I asked for), it is 4 a.m. again, and the Bride murmurs, "…Side dish."</p>
+<p>Episode 10, "The Renewal Notice Comes at 4 A.M.," opens with a rumor: whoever gets the letter vanishes. In truth, they move out. Here, the Bride eats the notice, and neighbors slip in their own, each with misutgaru (roasted grain powder). But the next notice comes by email, and the Bride glares at the phone.</p>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-01-ep9-before-after.jpg" alt="Panel overview of Episode 9: top, the 9 panels before the rewrite; bottom, the 20 panels after, with new panels in gold frames" width="1200" height="1032" loading="lazy" /><figcaption>Episode 9: top, 9 panels before the rewrite; bottom, 20 panels after (gold frame = newly drawn or redrawn)</figcaption></figure>
+<figure><img src="https://maidysama-stack.github.io/wkb-urban-legend-no32/blog/2026-12-14-urban-legend-ep9-10-rewrite-retrospective/ulretro-02-ep10-before-after.jpg" alt="Panel overview of Episode 10: top, the 11 panels before the rewrite; bottom, the 21 panels after, with new panels in gold frames" width="1200" height="1348" loading="lazy" /><figcaption>Episode 10: top, 11 panels before the rewrite; bottom, 21 panels after (gold frame = newly drawn or redrawn)</figcaption></figure>
+<p>Both remain free, with their original release dates.</p>
+<p class="notice">「だけ弁当」 (dake bento) is the name of a Lawson Store 100 product series. Sources: <a href="https://store100.lawson.co.jp/newentry/topics/detail/1529282_5006.html" target="_blank" rel="noopener">Lawson Store 100 official topics</a> · <a href="https://www.jiyu.co.jp/singo/" target="_blank" rel="noopener">Buzzword of the Year awards (Jiyu Kokumin-sha)</a></p>
+<div class="links">
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-009" target="_blank" rel="noopener">Read Ep.9 &quot;The Just-One Bento&quot; →</a>
+<a class="cta" href="https://takakoworld.com/comics/wkb-urban-legend/ep-010" target="_blank" rel="noopener">Read Ep.10 &quot;The Renewal Notice Comes at 4 A.M.&quot; →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/ai-orchestration-solo-creator-weak-spots.html" target="_blank" rel="noopener">Previous post: Running an AI Team Solo →</a>
+<a class="cta" href="https://blog.takakoworld.com/2026/12/webtoon-free-up-to-episode-20.html" target="_blank" rel="noopener">Previous post: Free Through Episode 20 →</a>
+</div>
+</section>
+</div>
+</div>
